@@ -1,0 +1,8 @@
+.env
+.pyc
+.__pychache__
+user.json
+.venv/
+.idea/
+
+.vscode/
